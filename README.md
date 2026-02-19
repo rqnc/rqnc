@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hey there, I'm Flame! 
+  Hey there, I'm Trojan! 
 </h1>
 
 <p align="center">
